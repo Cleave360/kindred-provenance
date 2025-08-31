@@ -1,0 +1,12 @@
+# runtime state (don’t ship)
+ledger.jsonl
+manifests/
+keys/private/
+*.key
+*.pem
+
+# OS / Python
+.DS_Store
+__pycache__/
+*.pyc
+.venv/

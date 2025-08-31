@@ -1,0 +1,4 @@
+[console_scripts]
+phi-stamp = kindred_provenance.phi_stamp:main
+phi-verify = kindred_provenance.verify:cli
+stamp-batch = kindred_provenance.batch:cli

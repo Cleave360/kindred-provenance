@@ -1,0 +1,32 @@
+[project]
+name = "kindred-provenance"
+version = "0.1.0"
+description = "Kindred provenance CLI (C2PA-style sidecars + UID)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+  "cryptography>=42",
+  "pillow>=10"
+]
+
+# Expose your CLIs (module:function)
+[project.scripts]
+phi-stamp   = "kindred_provenance.phi_stamp:main"
+phi-verify  = "kindred_provenance.verify:cli"
+stamp-batch = "kindred_provenance.batch:cli"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+# Tell setuptools you're using a src/ layout
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.optional-dependencies]
+watermark = ["some-watermark-lib>=1.0"]
+

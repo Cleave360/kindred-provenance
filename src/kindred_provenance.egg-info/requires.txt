@@ -1,0 +1,5 @@
+cryptography>=42
+pillow>=10
+
+[watermark]
+some-watermark-lib>=1.0

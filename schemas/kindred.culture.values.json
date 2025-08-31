@@ -1,0 +1,15 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"kindred.culture.values",
+  "type":"object",
+  "required":["values"],
+  "properties":{
+    "values":{
+      "type":"array",
+      "minItems":1,
+      "items":{"type":"object","required":["code","text"],
+        "properties":{"code":{"type":"string"}, "text":{"type":"string"}}}
+    }
+  }
+}
+

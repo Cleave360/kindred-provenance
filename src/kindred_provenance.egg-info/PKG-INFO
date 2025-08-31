@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: kindred-provenance
+Version: 0.1.0
+Summary: Kindred provenance CLI (C2PA-style sidecars + UID)
+License: MIT
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: cryptography>=42
+Requires-Dist: pillow>=10
+Provides-Extra: watermark
+Requires-Dist: some-watermark-lib>=1.0; extra == "watermark"
+Dynamic: license-file
+
+# kindred-provenance
+CLI to stamp and verify artifacts with C2PA-style manifests + Kindred UID.
+
+## Install
+pipx install .
+
+## Usage
+phi-stamp file.png --role Weaver -V FIELD-COH --sidecar same --root /path/to/workspace
+phi-verify file.png --root /path/to/workspace

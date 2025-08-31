@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "kindred.uid",
+  "type": "object",
+  "required": ["uid","scope"],
+  "properties": {
+    "uid": {"type":"string"},
+    "scope": {"type":"string"},
+    "entity_profile": {"type":"string"},
+    "role": {"type":"string","enum":["Weaver","Scrollkeeper","Auditor","Council"]},
+    "notes": {"type":"string"}
+  }
+}
+

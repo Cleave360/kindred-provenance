@@ -1,0 +1,40 @@
+{
+  "keys": [
+    {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "38eb8232118ff8e300fbae317bd07cbbd527fbbd71b3a85ca1302345d3891b6f",
+      "y": "8524ec47fc4b925dd8e924fe22994c66ff784d0255434a50a7b59f912f69ddfd",
+      "kid": "Weaver",
+      "use": "sig",
+      "alg": "ES256"
+    },
+    {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "35c311cb11e79c6492af6309d227828dda5ee1a380ce67b991c6c25620b8899c",
+      "y": "6306ca940595a4bdaa000ee30895fa946687f157357ee579408e3e5d97964195",
+      "kid": "Scrollkeeper",
+      "use": "sig",
+      "alg": "ES256"
+    },
+    {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "171286944fb27c73e8019c0d66e21dd55c89750e0b93201829e3545538fbc439",
+      "y": "7aa16b40c45105a4c61b840e35aa1ccff6e575e8ca1ed991bed19af717f36c67",
+      "kid": "Auditor",
+      "use": "sig",
+      "alg": "ES256"
+    },
+    {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "1d3b62781c2b4dd3bff8342c9f8cb2bc5157b18f72a115bf541df4dc183c8f2e",
+      "y": "3bfa6d9470f1f8bcf73069f0a40a1d8fe1e9fe0b14d16bf94b808735be2bbc26",
+      "kid": "Council",
+      "use": "sig",
+      "alg": "ES256"
+    }
+  ]
+}

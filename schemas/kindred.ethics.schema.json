@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "kindred.ethics",
+  "type": "object",
+  "required": ["scart","errm","rid"],
+  "properties": {
+    "scart":{"type":"string"},
+    "errm":{"type":"string"},
+    "rid":{"type":"string"},
+    "roi":{"type":["number","string"]},
+    "notes":{"type":"string"}
+  }
+}
+
